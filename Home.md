@@ -9,5 +9,4 @@
 ### Websites and Articles
 
 - [Object Oriented Design - Design Patterns](http://www.oodesign.com/) <http://www.oodesign.com/>
-
-### Videos/Courses
+- [Design Patterns in Dynamic Languages](http://norvig.com/design-patterns/design-patterns.pdf) (Norvig)
