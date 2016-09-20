@@ -2,9 +2,12 @@
 
 ### Books
 
-Introduction to Algorithms, 3rd Ed. by Cormen, Leiserson, Rivest & Stein
-Cracking the Coding Interview by Gayle Laakman
+- Introduction to Algorithms, 3rd Ed. (Cormen, Leiserson, Rivest, Stein, 2009)
+- Design Patterns: Elements of Reusable Object-Oriented Software (Gamma, Helm, Johnson, Vlissides, 1994)
+- Cracking the Coding Interview (Laakman, 2003)
 
-### Articles
+### Websites and Articles
+
+- [Object Oriented Design - Design Patterns](http://www.oodesign.com/) <http://www.oodesign.com/>
 
 ### Videos/Courses
